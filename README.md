@@ -1,5 +1,9 @@
 # eudplib
 
+
+[![description](https://img.youtube.com/vi/N2A7qghf8ps/0.jpg)](https://youtu.be/N2A7qghf8ps)
+
+
 > Go to [Armoha's fork](https://github.com/armoha/eudplib) for the maintained version.
 > This repository mainly exists for historical purposes (the original implementation)
 > and as a place for me to submit new PRs to that repository.
